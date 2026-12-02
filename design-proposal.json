@@ -1,0 +1,18 @@
+{
+  "site": "humbleclub",
+  "industry": "wellness-club",
+  "style": {
+    "primary": "#102 High-Fashion Art Direction",
+    "supporting": [],
+    "layout": ["#62 Asymmetric Grid Design", "#65 Immersive Full-Screen UI"],
+    "interaction": ["#38 Motion-First UI", "#72 Scroll-Triggered Animation Design"]
+  },
+  "fonts": ["Archivo"],
+  "palette": ["#2d211c", "#eee4ce"],
+  "hero": "editorial split with oversized stacked action words and the original half-speed vertical launch film",
+  "sections": ["split typographic video hero", "full-bleed original landscape club film", "offset editorial story", "interactive full-width offering gallery", "asymmetric class index with GSAP scroll-scrubbed photo slider", "switchable pricing rail", "compact visit diptych and short footer"],
+  "motifs": ["original Humble Club film frames and wordmark"],
+  "components": ["OriginalVideo", "OfferingTabs", "ClassTabs", "ClassPhotoSlider", "MembershipTabs", "FooterHeight"],
+  "header": "sticky, original logo left, sentence-case navigation right",
+  "footer": "96px single-row grid with logo left, navigation centered, social links and copyright right"
+}

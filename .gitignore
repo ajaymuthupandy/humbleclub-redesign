@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+.vercel/
+qa/
+qa-live/
+audit/
+screenshots/
+assets-original/
+.env*
+*.log
+*.tsbuildinfo
+qa-assets.jpg

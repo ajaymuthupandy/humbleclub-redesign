@@ -1,0 +1,51 @@
+{
+  "site": "humbleclub",
+  "originalUrl": "https://www.humbleclub.co",
+  "originalDomain": "humbleclub.co",
+  "siteType": "single-page",
+  "industry": "wellness-club",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Archivo",
+    "allowed": ["Archivo"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#2d211c", "#eee4ce"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": true,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#102 High-Fashion Art Direction",
+    "supporting": [],
+    "layout": ["#62 Asymmetric Grid Design", "#65 Immersive Full-Screen UI"],
+    "interaction": ["#38 Motion-First UI", "#72 Scroll-Triggered Animation Design"]
+  },
+  "notes": ["Original logo, photography, brand colours and content retained; Archivo matched to the logo grotesk and used as one variable family.", "Original 16-second vertical and 8-second landscape videos autoplay muted on loop at 0.5x, with reduced-motion posters.", "Desktop footer compacted to a 96px single row with logo left, navigation exactly centered, social links and copyright right; mobile footer is content-sized and stacked.", "Desktop Classes pins for two viewport scroll intervals until all three images complete, with pinSpacing true; mobile and reduced-motion stay un-pinned. No pagination dots or heading full stops."]
+}
