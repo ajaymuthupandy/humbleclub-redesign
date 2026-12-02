@@ -11,3 +11,6 @@ assets-original/
 *.log
 *.tsbuildinfo
 qa-assets.jpg
+
+.vercel
+.env*
